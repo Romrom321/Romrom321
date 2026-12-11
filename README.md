@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**Romrom321/Romrom321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Romrom/Romrom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
